@@ -2,7 +2,7 @@
 import React from 'react';
 import { loadStripe } from '@stripe/stripe-js';
 
-const stripePromise = loadStripe('pk_test_51SBVucChKHFQxLPK1iijLhkyuMfxdwlYRcvjli8orrluo49hcOowBOgxikWUxIIETu1eyiIyR9p3NQhQdHLkWXYp004dvWEow4'); // Replace with your test key
+const stripePromise = loadStripe('pk_test_51SBVucChKHFQxLPK1iijLhkyuMfxdwlYRcvjli8orrluo49hcOowBOgxikWUxIIETu1eyiIyR9p3NQhQdHLkWXYp004dvWEow4'); 
 
 const PricingPlans = () => {
   const handleCheckout = async () => {
@@ -25,9 +25,7 @@ const PricingPlans = () => {
       <div>
         <h3>Premium Plan - $10/month</h3>
         <ul>
-          <li>Post articles with image</li>
-          <li>Access to admin dashboard</li>
-          <li>Customize theme</li>
+          <li>Able to Customize theme and discover more amazing premium feature</li>
         </ul>
         <button onClick={()=> window.location.href='https://buy.stripe.com/test_4gM5kC0Tv0OI0Ng1b11RC00'}>Subscribe to Premium</button>
 

@@ -44,3 +44,23 @@
     transform: rotate(360deg);
   }
 }
+
+.light-theme {
+  background-color: white;
+  color: black;
+}
+
+.dark-theme {
+  background-color: #473737;
+  color: rgb(157, 177, 241);
+}
+
+body.light {
+  background-color: white;
+  color: black;
+}
+
+body.dark {
+  background-color: #1a1a1a;
+  color: white;
+}
